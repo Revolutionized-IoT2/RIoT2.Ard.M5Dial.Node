@@ -4,6 +4,10 @@ All notable documentation changes to `RIoT2.Ard.M5Dial.Node`.
 
 ## [Unreleased]
 
+## [0.7.0]
+
+- Added: the node can be restarted from the UI's System page (`system.restart`, Orchestrator 1.29.0).
+
 ## [0.6.0] - 2026-11-02
 
 Wiegand card readers ([I42](https://github.com/Revolutionized-IoT2/.github/blob/main/docs/increments/phase-3-4.md#i42-wiegand-peripheral-s)). Flash over OTA as before; nothing changes until a configuration adds
